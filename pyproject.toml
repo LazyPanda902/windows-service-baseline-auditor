@@ -1,0 +1,23 @@
+[build-system]
+requires=["setuptools>=68"]
+build-backend="setuptools.build_meta"
+
+[project]
+name="windows-service-baseline-auditor"
+version="0.1.0"
+description="Offline checker for sanitized Windows service-state snapshots."
+requires-python=">=3.11"
+license={text="MIT"}
+dependencies=[]
+
+[project.optional-dependencies]
+dev=["pytest>=8"]
+
+[project.scripts]
+windows-service-baseline-auditor="windows_service_baseline_auditor.cli:main"
+
+[tool.setuptools.packages.find]
+where=["src"]
+
+[tool.pytest.ini_options]
+testpaths=["tests"]

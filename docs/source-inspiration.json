@@ -1,0 +1,8 @@
+{
+  "source_repo": "vibber-ai/fastapi-azure-auth",
+  "source_reference_url": "https://github.com/vibber-ai/fastapi-azure-auth",
+  "reference_only": true,
+  "copy_code_allowed": false,
+  "implementation": "original",
+  "recovery_batch": 4
+}
